@@ -1,0 +1,6 @@
+{
+  "name": "AutoBridge",
+  "description": "Cầu nối đưa các ứng dụng tương thích trên điện thoại lên màn hình ô tô qua Android Auto mượt mà và an toàn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

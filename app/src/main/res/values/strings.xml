@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">AutoBridge</string>
+    <string name="app_tagline">Cầu nối Android Auto an toàn</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Tổng quan</string>
+    <string name="nav_apps">Ứng dụng</string>
+    <string name="nav_split">Chia đôi</string>
+    <string name="nav_preview">Mô phỏng</string>
+    <string name="nav_settings">An toàn</string>
+
+    <!-- Connection Status -->
+    <string name="connection_not_connected">Chưa kết nối Android Auto</string>
+    <string name="connection_projection">Đang kết nối Android Auto</string>
+    <string name="connection_native">Android Automotive OS</string>
+    <string name="connection_unknown">Đang kiểm tra kết nối</string>
+    <string name="connection_hint_disconnected">Cắm cáp USB dữ liệu hoặc kết nối không dây để đưa ứng dụng lên màn hình xe.</string>
+    <string name="connection_hint_connected">Cầu nối đã sẵn sàng. Các ứng dụng an toàn đang đồng bộ trực tiếp lên màn hình ô tô.</string>
+
+    <!-- Safety Modes -->
+    <string name="mode_driving">Đang lái xe</string>
+    <string name="mode_parked">Đang đỗ xe</string>
+    <string name="badge_driving_safe">An toàn lái</string>
+    <string name="badge_parked_only">Chỉ khi đỗ</string>
+    <string name="badge_aa_native">Chuẩn AA</string>
+
+    <!-- Dashboard -->
+    <string name="section_quick_actions">Thao tác nhanh trên xe</string>
+    <string name="section_pinned_apps">Đã ghim lên màn hình ô tô</string>
+    <string name="btn_open_preview">Xem màn hình xe</string>
+    <string name="btn_open_aa_settings">Cài đặt Android Auto</string>
+    <string name="btn_add_shortcut">Thêm lối tắt</string>
+    <string name="btn_manage_all">Quản lý</string>
+    <string name="stat_pinned">Đã ghim</string>
+    <string name="stat_aa_ready">Chuẩn AA</string>
+    <string name="stat_safe_mode">Chế độ</string>
+
+    <!-- App Hub -->
+    <string name="search_apps_hint">Tìm ứng dụng hoặc lối tắt…</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_aa">Chuẩn AA</string>
+    <string name="filter_nav">Bản đồ</string>
+    <string name="filter_media">Âm nhạc</string>
+    <string name="filter_comm">Liên lạc</string>
+    <string name="filter_parked">Đỗ xe</string>
+    <string name="empty_apps_title">Chưa có ứng dụng phù hợp</string>
+    <string name="empty_apps_desc">Thử đổi bộ lọc hoặc tạo lối tắt dẫn đường, gọi điện, nghe nhạc an toàn riêng cho xe của bạn.</string>
+    <string name="btn_refresh_apps">Quét lại ứng dụng</string>
+
+    <!-- Car App Service Strings -->
+    <string name="car_home_title">AutoBridge</string>
+    <string name="car_mode_toggle_drive">Chế độ: Đang lái xe</string>
+    <string name="car_mode_toggle_park">Chế độ: Đang đỗ xe</string>
+    <string name="car_parked_notice_title">Giới hạn an toàn khi lái xe</string>
+    <string name="car_parked_notice_body">Ứng dụng này được thiết lập chỉ sử dụng khi xe đã đỗ hoàn toàn để tránh mất tập trung.</string>
+    <string name="car_action_back">Quay lại</string>
+    <string name="car_action_open_phone">Mở trên điện thoại</string>
+    <string name="car_action_switch_park">Chuyển chế độ đỗ xe</string>
+    <string name="car_quick_title">Lối tắt nhanh</string>
+    <string name="car_empty_pinned">Chưa ghim ứng dụng nào. Hãy mở AutoBridge trên điện thoại để thêm lối tắt.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_cockpit_hero">Hình minh họa màn hình buồng lái ô tô kết nối AutoBridge</string>
+    <string name="cd_preview_bg">Nền màn hình mô phỏng Android Auto</string>
+    <string name="cd_empty_illustration">Biểu tượng màn hình xe với các ô ứng dụng</string>
+    <string name="cd_pin_toggle">Ghim hoặc bỏ ghim ứng dụng lên màn hình xe</string>
+    <string name="cd_clear_search">Xóa từ khóa tìm kiếm</string>
+</resources>
